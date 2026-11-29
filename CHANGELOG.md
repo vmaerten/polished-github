@@ -4,6 +4,10 @@ All notable changes to Polished GitHub. Versions follow [Semantic Versioning](ht
 
 ## Unreleased
 
+### ✨ Features
+
+- In the Files changed tab of a pull request, Shift+J jumps to the next unresolved review conversation and Shift+K to the previous one (`unresolved-navigation`).
+
 ## 0.5.0 - 2026-11-20
 
 ### ✨ Features

@@ -32,6 +32,9 @@
 	"feature_unresolvedComments": {
 		"message": "Affiche le nombre de conversations de revue encore non résolues de chaque PR ouverte dans les listes de pull requests, celle d'un dépôt et la vôtre sur github.com/pulls."
 	},
+	"feature_unresolvedNavigation": {
+		"message": "Passe à la conversation de revue non résolue suivante dans l'onglet Files changed d'une pull request avec Maj+J, et à la précédente avec Maj+K."
+	},
 	"feature_stackActions": {
 		"message": "Passe toute une stack de pull requests en ready for review, et demande aussi sur les autres PRs de la stack les reviewers ajoutés sur l'une d'elles."
 	},
