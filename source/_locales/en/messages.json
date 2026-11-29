@@ -32,6 +32,9 @@
 	"feature_unresolvedComments": {
 		"message": "Shows how many review conversations are still unresolved on each open PR in the pull request lists, of a repository and your own on github.com/pulls."
 	},
+	"feature_unresolvedNavigation": {
+		"message": "Jumps to the next unresolved review conversation in the Files changed tab of a pull request with Shift+J, and to the previous one with Shift+K."
+	},
 	"feature_stackActions": {
 		"message": "Marks a whole stack of pull requests ready for review, and requests the reviewers you add on one PR of a stack on the others too."
 	},
