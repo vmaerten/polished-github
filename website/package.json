@@ -9,10 +9,10 @@
 		"preview": "astro preview"
 	},
 	"dependencies": {
-		"@astrojs/markdown-satteri": "^0.4.6",
+		"@astrojs/markdown-satteri": "^0.5.0",
 		"astro": "^7.4.4"
 	},
 	"devDependencies": {
-		"cf": "1.0.0"
+		"cf": "1.4.0"
 	}
 }
