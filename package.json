@@ -25,7 +25,7 @@
 		"@typescript/native": "npm:typescript@7",
 		"happy-dom": "^21.0.4",
 		"npm-run-all2": "^9.0.4",
-		"oxfmt": "^0.75.0",
+		"oxfmt": "^0.85.0",
 		"oxlint": "^1.90.0",
 		"oxlint-tsgolint": "^7.0.2005",
 		"rollup-plugin-svelte": "^7.2.3",
@@ -36,5 +36,5 @@
 		"vitest": "^5.0.5",
 		"web-ext": "^10.8.0"
 	},
-	"packageManager": "pnpm@12.16.1"
+	"packageManager": "pnpm@12.31.0"
 }
